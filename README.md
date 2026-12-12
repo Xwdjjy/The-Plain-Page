@@ -32,8 +32,8 @@
 
 如果你希望每次打开主页都自动获取最新版本（无需手动更新），可以使用以下链接：
 
-- **jsDelivr CDN（推荐）**  
-  `https://cdn.jsdelivr.net/gh/Xwdjjy/The-Plain-Page/Custom.xaml`
+- **Gh-proxy（推荐）**  
+  `https://v4.gh-proxy.org/https://github.com/Xwdjjy/The-Plain-Page/releases/latest/download/Custom.xaml`
 - **GitHub Pages**  
   `https://xwdjjy.github.io/The-Plain-Page/Custom.xaml`
 - **Github Release**  
