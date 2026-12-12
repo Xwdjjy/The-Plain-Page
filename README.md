@@ -1,9 +1,9 @@
 # The Plain Page（普兰主页）
 
 <p align="center">
-  <img src="https://img.shields.io/badge/版本-v0.0.2-blue" alt="版本">
-  <img src="https://img.shields.io/badge/PCLⅡ-主页项目-brightgreen" alt="PCLⅡ">
-  <img src="https://img.shields.io/badge/作者-Xwdjjy-ff69b4" alt="作者">
+  <img src="https://img.shields.io/badge/版本-v0.0.2-blue?link=https://github.com/Xwdjjy/The-Plain-Page/releases" alt="版本">
+  <img src="https://img.shields.io/badge/PCLⅡ-主页项目-brightgreen?link=https://github.com/Xwdjjy/The-Plain-Page" alt="PCLⅡ">
+  <img src="https://img.shields.io/badge/作者-Xwdjjy-ff69b4?link=https%3A%2F%2Fgithub.com%2FXwdjjy" alt="作者">
 </p>
 
 <p align="center">
